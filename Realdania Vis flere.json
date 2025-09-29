@@ -1,0 +1,105 @@
+{
+    "title": "Realdanis Vis flere",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1237,
+            "height": 1039,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://realdania.dk/tema/havvandsstigninger",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://realdania.dk/tema/havvandsstigninger",
+                    "title": "Havvandsstigning"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.load-more p"
+                ],
+                [
+                    "xpath///*[@id=\"main-container\"]/div/section[4]/div/div/div[2]/div/div[2]/div/p"
+                ],
+                [
+                    "pierce/div.load-more p"
+                ],
+                [
+                    "text/Vis flere"
+                ]
+            ],
+            "offsetY": 1.328125,
+            "offsetX": 59.140625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.load-more p"
+                ],
+                [
+                    "xpath///*[@id=\"main-container\"]/div/section[4]/div/div/div[2]/div/div[2]/div/p"
+                ],
+                [
+                    "pierce/div.load-more p"
+                ],
+                [
+                    "text/Vis flere"
+                ]
+            ],
+            "offsetY": 5.390625,
+            "offsetX": 49.140625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.load-more p"
+                ],
+                [
+                    "xpath///*[@id=\"main-container\"]/div/section[4]/div/div/div[2]/div/div[2]/div/p"
+                ],
+                [
+                    "pierce/div.load-more p"
+                ],
+                [
+                    "text/Vis flere"
+                ]
+            ],
+            "offsetY": 2.453125,
+            "offsetX": 24.140625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.load-more p"
+                ],
+                [
+                    "xpath///*[@id=\"main-container\"]/div/section[4]/div/div/div[2]/div/div[2]/div/p"
+                ],
+                [
+                    "pierce/div.load-more p"
+                ],
+                [
+                    "text/Vis flere"
+                ]
+            ],
+            "offsetY": 5.515625,
+            "offsetX": 35.140625
+        }
+    ]
+}
